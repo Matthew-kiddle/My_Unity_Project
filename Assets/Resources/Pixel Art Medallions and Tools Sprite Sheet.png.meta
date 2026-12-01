@@ -1,0 +1,444 @@
+fileFormatVersion: 2
+guid: 5043dbb18cbb1d946bffaf5ad78d463f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7853878035084347321
+    second: Pixel Art Medallions and Tools Sprite Sheet_0
+  - first:
+      213: -8890203474937667152
+    second: Pixel Art Medallions and Tools Sprite Sheet_1
+  - first:
+      213: -4738059494807031732
+    second: Pixel Art Medallions and Tools Sprite Sheet_2
+  - first:
+      213: 4063105082611074442
+    second: Pixel Art Medallions and Tools Sprite Sheet_3
+  - first:
+      213: 3521115930166905914
+    second: Pixel Art Medallions and Tools Sprite Sheet_4
+  - first:
+      213: 3332623197082218762
+    second: Pixel Art Medallions and Tools Sprite Sheet_5
+  - first:
+      213: -5615676035108074304
+    second: Pixel Art Medallions and Tools Sprite Sheet_6
+  - first:
+      213: -5280859564991454016
+    second: Pixel Art Medallions and Tools Sprite Sheet_7
+  - first:
+      213: -5156983879404311160
+    second: Pixel Art Medallions and Tools Sprite Sheet_8
+  - first:
+      213: -4650570271767272177
+    second: Pixel Art Medallions and Tools Sprite Sheet_9
+  - first:
+      213: -2722648968135191296
+    second: Pixel Art Medallions and Tools Sprite Sheet_10
+  - first:
+      213: 1954248777337761812
+    second: Pixel Art Medallions and Tools Sprite Sheet_11
+  - first:
+      213: 7677720221929301611
+    second: Pixel Art Medallions and Tools Sprite Sheet_12
+  - first:
+      213: 4781719207021096781
+    second: Pixel Art Medallions and Tools Sprite Sheet_13
+  - first:
+      213: -3728348712938279771
+    second: Pixel Art Medallions and Tools Sprite Sheet_14
+  - first:
+      213: -3624069238247981377
+    second: Pixel Art Medallions and Tools Sprite Sheet_15
+  - first:
+      213: 982569680326229928
+    second: Pixel Art Medallions and Tools Sprite Sheet_16
+  - first:
+      213: -8697386177108358601
+    second: Pixel Art Medallions and Tools Sprite Sheet_17
+  - first:
+      213: 7246850671555949466
+    second: Pixel Art Medallions and Tools Sprite Sheet_18
+  - first:
+      213: 1867479358975835035
+    second: Pixel Art Medallions and Tools Sprite Sheet_19
+  - first:
+      213: 1660433963998586565
+    second: Pixel Art Medallions and Tools Sprite Sheet_20
+  - first:
+      213: 5216350924367519649
+    second: Pixel Art Medallions and Tools Sprite Sheet_21
+  - first:
+      213: -5032994196301119521
+    second: Pixel Art Medallions and Tools Sprite Sheet_22
+  - first:
+      213: -5397879650880921293
+    second: Pixel Art Medallions and Tools Sprite Sheet_23
+  - first:
+      213: -8713369657943731689
+    second: Pixel Art Medallions and Tools Sprite Sheet_24
+  - first:
+      213: -3834508495657562340
+    second: Pixel Art Medallions and Tools Sprite Sheet_25
+  - first:
+      213: 2395167717891596206
+    second: Pixel Art Medallions and Tools Sprite Sheet_26
+  - first:
+      213: -3620641856138046903
+    second: Pixel Art Medallions and Tools Sprite Sheet_27
+  - first:
+      213: -586982897776859448
+    second: Pixel Art Medallions and Tools Sprite Sheet_28
+  - first:
+      213: 1446572705905143442
+    second: Pixel Art Medallions and Tools Sprite Sheet_29
+  - first:
+      213: -1743045620618838644
+    second: Pixel Art Medallions and Tools Sprite Sheet_30
+  - first:
+      213: -5982389803030287695
+    second: Pixel Art Medallions and Tools Sprite Sheet_31
+  - first:
+      213: -8703671866500790803
+    second: Pixel Art Medallions and Tools Sprite Sheet_32
+  - first:
+      213: -5684687125709628083
+    second: Pixel Art Medallions and Tools Sprite Sheet_33
+  - first:
+      213: 1895128980884716745
+    second: Pixel Art Medallions and Tools Sprite Sheet_34
+  - first:
+      213: -1861882976047921716
+    second: Pixel Art Medallions and Tools Sprite Sheet_35
+  - first:
+      213: -5410685476876803505
+    second: Pixel Art Medallions and Tools Sprite Sheet_36
+  - first:
+      213: -8155857051278912951
+    second: Pixel Art Medallions and Tools Sprite Sheet_37
+  - first:
+      213: 1214649949641509838
+    second: Pixel Art Medallions and Tools Sprite Sheet_38
+  - first:
+      213: 1061306708853979746
+    second: Pixel Art Medallions and Tools Sprite Sheet_39
+  - first:
+      213: 2588872841903632585
+    second: Pixel Art Medallions and Tools Sprite Sheet_40
+  - first:
+      213: -6481458514959878313
+    second: Pixel Art Medallions and Tools Sprite Sheet_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 512
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Medallions and Tools Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 444
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7027616749efc60800000000000000
+      internalID: 7853878035084347321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Medallions and Tools Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 444
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1a567ba07af9480800000000000000
+      internalID: -8890203474937667152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Medallions and Tools Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 444
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c403c572ef70f3eb0800000000000000
+      internalID: -4738059494807031732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Medallions and Tools Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 444
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a850e1e9b8c036830800000000000000
+      internalID: 4063105082611074442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Medallions and Tools Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c419668448dd030800000000000000
+      internalID: 3521115930166905914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Medallions and Tools Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 1
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01ff48042bdf3e20800000000000000
+      internalID: 3332623197082218762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Medallions and Tools Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 1
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc85b1366c1112b0800000000000000
+      internalID: -5615676035108074304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Medallions and Tools Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 1
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4e5ff643e96b6b0800000000000000
+      internalID: -5280859564991454016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 24d722d620153974f867caf514e47e06
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":2.0},"gridSpriteSize":{"x":443.0,"y":443.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pixel Art Medallions and Tools Sprite Sheet_0: 7853878035084347321
+      Pixel Art Medallions and Tools Sprite Sheet_1: -8890203474937667152
+      Pixel Art Medallions and Tools Sprite Sheet_2: -4738059494807031732
+      Pixel Art Medallions and Tools Sprite Sheet_3: 4063105082611074442
+      Pixel Art Medallions and Tools Sprite Sheet_4: 3521115930166905914
+      Pixel Art Medallions and Tools Sprite Sheet_5: 3332623197082218762
+      Pixel Art Medallions and Tools Sprite Sheet_6: -5615676035108074304
+      Pixel Art Medallions and Tools Sprite Sheet_7: -5280859564991454016
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
